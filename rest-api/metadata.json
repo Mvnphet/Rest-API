@@ -1,0 +1,5 @@
+{
+  "name": "REST API",
+  "description": "An interactive educational tool to learn Node.js, Express, and Mongoose. Includes code generation, a Postman-like API simulator, and an AI tutor.",
+  "requestFramePermissions": []
+}
